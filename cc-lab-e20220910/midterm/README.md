@@ -39,6 +39,6 @@ A Query on the base table requires a `student_id` because it is the partition ke
 
 ## Clean-Up Confirmation
 
-- [ ] `ddb-client`, `enrollments`, `cli-sg`, `data-igw`, and `data-vpc` deleted.
+- [X] `ddb-client`, `enrollments`, `cli-sg`, `data-igw`, and `data-vpc` deleted.
 
 
